@@ -75,13 +75,10 @@ Personal proficiency ratings have not been supplied. Add your own self-assessmen
 ## 05 / GitHub analytics
 
 <div align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=amirmahor&show_icons=true&hide_rank=true&bg_color=101a2b&title_color=c6a978&text_color=d7e3f2&icon_color=8eb6e5&border_color=405673&border_radius=18" alt="Public GitHub statistics" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amirmahor&layout=donut&langs_count=6&bg_color=101a2b&title_color=c6a978&text_color=d7e3f2&border_color=405673&border_radius=18" alt="Public repository language distribution by percentage" />
-  <br/><br/>
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=amirmahor&bg_color=101a2b&color=d7e3f2&line=8eb6e5&point=c6a978&area=true&area_color=436589&hide_border=false&radius=18" alt="GitHub contribution activity" />
+  <a href="https://github.com/amirmahor?tab=repositories"><img width="100%" src="./assets/analytics.svg" alt="Public GitHub metrics, repository language percentages and recent public events" /></a>
 </div>
 
-<sub>Language shares reflect public repository code, not personal proficiency. Live cards use external services and may be temporarily unavailable.</sub>
+<sub>Updated by GitHub Actions. Language shares reflect public repository code, including this profile repository, not personal proficiency. Recent public events are not the complete contribution history.</sub>
 
 ## 06 / Selected work & professional links
 
